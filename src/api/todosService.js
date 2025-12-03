@@ -27,7 +27,7 @@ export async function updateTodo(id, payload) {
 }
 
 export async function deleteTodo(id) {
-  const res = await fetch(`${API_URL}/${id}`, { method: 'DELETE' })
+  const res = await fetch(`${API_URL}/${id}`, { method: 'DELETE' }) // eliminar todo por id
   if (!res.ok) throw new Error('Error deleting todo')
   return { id }
 }
