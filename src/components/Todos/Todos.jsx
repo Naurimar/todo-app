@@ -11,8 +11,8 @@ export default function Todos() {
   useEffect(() => {
     let mounted = true
     async function load() {
-      setLoading(true)
-      setError(null)
+      setLoading(true) // indicador de carga
+      setError(null) // manejo de error
       try {
         const data = await fetchTodos(10)
         if (mounted) setTodos(data)
