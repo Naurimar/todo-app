@@ -14,3 +14,24 @@ The React Compiler is not enabled on this template because of its impact on dev 
 ## Expanding the ESLint configuration
 
 If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+
+
+# todo-app
+
+**Actividad:** GA1-220501096-03-AA1-EV10 – Navegación, formularios y consumo de datos en React
+
+## Descripción
+Aplicación de ejemplo que implementa rutas, formularios controlados y consumo de una API REST.
+Permite: listar todos, crear nuevos todos, marcar completado/pendiente y eliminar.
+
+## Requisitos
+- Node.js LTS
+- npm
+- Cuenta GitHub (para subir repo)
+
+## Cómo ejecutar
+```bash
+git clone <tu-repo-url>
+cd todo-app
+npm install
+npm run dev
