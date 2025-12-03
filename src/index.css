@@ -66,3 +66,55 @@ button:focus-visible {
     background-color: #f9f9f9;
   }
 }
+
+body { 
+font-family: Arial, sans-serif; 
+margin: 0; 
+padding: 0; 
+}
+.nav { 
+padding: 1rem; 
+background:#f3f3f3; 
+}
+.container { 
+padding: 1rem; 
+}
+.todo-form { 
+display:flex; 
+gap:0.5rem; 
+margin-bottom:1rem; 
+}
+.todo-form input { 
+flex:1; 
+padding:0.5rem; 
+}
+.todos-list { 
+list-style:none; 
+padding:0; 
+}
+.todo-item { 
+display:flex; 
+justify-content:space-between; 
+align-items:center; 
+padding:0.5rem 0; 
+border-bottom:1px solid #eee; 
+}
+.todo-item.done span { 
+text-decoration: line-through; 
+color: #777; 
+}
+.form-error { 
+color: #b00; 
+margin-top:0.5rem; 
+}
+.error {
+color: #b00; 
+}
+button { 
+cursor:pointer; 
+padding:0.4rem 0.6rem; 
+border-radius:6px; 
+border:1px solid #ccc; 
+background:white;
+}
+
