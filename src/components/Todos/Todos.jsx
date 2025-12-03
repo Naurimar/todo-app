@@ -17,9 +17,9 @@ export default function Todos() {
         const data = await fetchTodos(10)
         if (mounted) setTodos(data)
       } catch (err) {
-        setError(err.message)
+        setError(err.message) // capturar error
       } finally {
-        if (mounted) setLoading(false)
+        if (mounted) setLoading(false) // finalizar indicador de carga
       }
     }
     load()
