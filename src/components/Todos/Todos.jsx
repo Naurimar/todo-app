@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from 'react'
 import { fetchTodos, createTodo, updateTodo, deleteTodo } from '../../api/todosService'
-import TodoItem from './TodoItem'
-import TodoForm from '../TodoForm/TodoForm'
+import TodoItem from './TodoItem' //se agrego
+import TodoForm from '../TodoForm/TodoForm' //se agrego
 
 export default function Todos() {
   const [todos, setTodos] = useState([])
