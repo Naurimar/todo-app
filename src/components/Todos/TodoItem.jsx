@@ -14,7 +14,7 @@ export default function TodoItem({ todo, onToggle, onDelete }) {
         <span>{todo.title}</span>
       </label>
 
-      <button onClick={() => onDelete(todo.id)} aria-label={`Eliminar ${todo.title}`}>Eliminar</button>
+      <button onClick={() => onDelete(todo.id)} aria-label={`Eliminar ${todo.title}`}>Eliminar</button> // requisito: agregar botón eliminar
     </li>
   )
 }
