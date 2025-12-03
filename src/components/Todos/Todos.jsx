@@ -65,10 +65,10 @@ export default function Todos() {
       {error && <p className="error">Error: {error}</p>}
       <ul className="todos-list">
         {todos.map(todo => (
-          <TodoItem key={todo.id} todo={todo} onToggle={handleToggle} onDelete={handleDelete} />
+          <TodoItem key={todo.id} todo={todo} onToggle={handleToggle} onDelete={handleDelete} /> // se pasa onDelete como prop
         ))}
       </ul>
-      {!loading && todos.length === 0 && <p>No hay tareas disponibles.</p>}
+      {!loading && todos.length === 0 && <p>No hay tareas disponibles.</p>} // mensaje si no hay tareas
     </section>
   )
 }

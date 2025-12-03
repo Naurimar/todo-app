@@ -25,7 +25,7 @@ export default function TodoForm({ onCreate }) {
         placeholder="Nueva tarea"
         aria-label="Título todo"
       />
-      <button type="submit">Agregar</button>
+      <button type="submit">Agregar</button> // requisito: botón para agregar
       {error && <p className="form-error">{error}</p>}
     </form>
   )
