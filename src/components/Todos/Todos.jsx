@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from 'react'
 import { fetchTodos, createTodo, updateTodo, deleteTodo } from '../../api/todosService'
-import TodoItem from './TodoItem' //se agrego
-import TodoForm from '../TodoForm/TodoForm' //se agrego
+import TodoItem from './TodoItem' //se agrego el import como requisito
+import TodoForm from '../TodoForm/TodoForm' //se agrego para el formulario
 
 export default function Todos() {
   const [todos, setTodos] = useState([])
